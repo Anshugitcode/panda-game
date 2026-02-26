@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #d7f8ff 0%, #f0fff4 50%, #e0f2d5 100%);
+  display: grid;
+  place-items: center;
+}
+
+.game-shell {
+  width: min(920px, 95vw);
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 1rem 1.5rem 1.5rem;
+}
+
+h1, h2 {
+  margin: 0.3rem 0;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  margin-top: 0;
+}
+
+.hud {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin: 0.7rem 0;
+  flex-wrap: wrap;
+  font-size: 0.97rem;
+}
+
+#gameCanvas {
+  width: 100%;
+  border: 3px solid #2a5d2a;
+  border-radius: 12px;
+  background: #87ceeb;
+}
+
+.controls {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(80px, 1fr));
+  gap: 0.6rem;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.65rem;
+  background: #2e7d32;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9fa8a3;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background: #1f5a24;
+}
+
+.level-picker {
+  margin-top: 1rem;
+}
+
+.level-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+}
+
+.level-buttons button.active {
+  outline: 3px solid #fdd835;
+}

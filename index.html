@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panda Run Adventure</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <h1>Panda Run Adventure</h1>
+    <p class="subtitle">Help the panda run from left to right and clear all 4 levels.</p>
+
+    <section class="hud">
+      <div><strong>Level:</strong> <span id="level">1</span>/4</div>
+      <div><strong>Status:</strong> <span id="status">Reach the green finish line!</span></div>
+      <div><strong>Unlocked:</strong> <span id="unlocked">1</span>/4</div>
+    </section>
+
+    <canvas id="gameCanvas" width="800" height="380" aria-label="Panda game field"></canvas>
+
+    <section class="controls" aria-label="Direction controls">
+      <button data-dir="left" type="button">⬅ Left</button>
+      <button data-dir="up" type="button">⬆ Up</button>
+      <button data-dir="down" type="button">⬇ Down</button>
+      <button data-dir="right" type="button">Right ➡</button>
+    </section>
+
+    <section class="level-picker">
+      <h2>Levels</h2>
+      <div id="levelButtons" class="level-buttons"></div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
